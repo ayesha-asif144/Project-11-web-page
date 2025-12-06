@@ -1,0 +1,72 @@
+body{
+    background-image: linear-gradient(to top right , rgb(77, 0, 77), rgb(1, 47, 56) ,rgb(4, 103, 165));
+    background-repeat: no-repeat;
+    height: 900px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+}
+li{
+    margin-left: 50px;
+    margin-top: 15px;
+    font-size: 13px;
+}
+.navbar{
+    display: flex;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    margin-left: 60px;
+}
+.section{
+    margin-top: 200px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+#sign{
+    margin-left: 50px;
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+.four{
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 5px 10px 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+img{
+    margin-left: 600px;
+    margin-top: -300px;
+}
+p{
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#one{
+    background-color: rgb(33, 127, 189);
+    padding: 7px 17px 7px 17px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: white;
+    border: none;
+}
+#two{
+    background-color: transparent;
+    color: white;
+    border-radius: 4px;
+    padding: 6px 13px 6px 13px ;
+    border: 1px solid white;
+    margin-left: 10px;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
